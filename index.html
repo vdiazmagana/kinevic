@@ -1909,7 +1909,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .caso-ba { grid-template-columns: 1fr; }
       .ba-item img { height: 200px !important; }
     }
-  </style>
+  
+  /* Quiénes somos · pilares y director (dic 2026) */
+  .pilares { display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; max-width:1100px; margin:2.5rem auto 3.5rem; }
+  .pilar { border:1px solid var(--border); border-top:3px solid var(--teal); border-radius:10px; padding:1.5rem 1.4rem; background:var(--white); }
+  .pilar-num { font-family:'Montserrat',sans-serif; font-weight:800; font-size:0.8rem; letter-spacing:0.12em; color:#1A6B79; }
+  .pilar-t { font-family:'Montserrat',sans-serif; font-weight:800; font-size:1.1rem; margin:0.4rem 0 0.35rem; color:var(--charcoal); }
+  .pilar-d { font-size:1rem; color:#4a5563; line-height:1.65; }
+  .director { display:grid; grid-template-columns:minmax(220px,340px) 1fr; gap:2.5rem; align-items:center; max-width:1100px; margin:0 auto; background:var(--gray-light); border-radius:14px; padding:2.25rem; }
+  .director-foto img { width:100%; height:auto; border-radius:10px; display:block; }
+  .director-tag { font-size:0.75rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#1A6B79; margin-bottom:0.4rem; }
+  .director-nombre { font-family:'Montserrat',sans-serif; font-size:1.9rem; font-weight:800; line-height:1.15; color:var(--charcoal); }
+  .director-rol { font-weight:700; color:#4a5563; margin:0.3rem 0 0.9rem; }
+  .director-cred { font-size:0.95rem; font-weight:700; color:var(--charcoal); border-left:3px solid var(--teal); padding-left:0.8rem; margin-bottom:1rem; line-height:1.6; }
+  .director-cred span { color:var(--teal); padding:0 0.2rem; }
+  .director-bio { font-size:1.02rem; color:#3d4652; line-height:1.75; margin-bottom:0.8rem; }
+  .director-btns { display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1.2rem; }
+  @media(max-width:860px){ .pilares{grid-template-columns:1fr;} .director{grid-template-columns:1fr; padding:1.5rem;} .director-foto{max-width:320px;} .director-nombre{font-size:1.6rem;} }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1919,7 +1936,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "alternateName": ["KINEVIC", "KINEVIC Talca", "KINEVIC – Centro de Kinesiología y Ejercicio Físico"],
   "description": "Centro de kinesiología en Talca: rehabilitación deportiva, post-quirúrgica, dolor de columna, ejercicio terapéutico y atención Fonasa con atención personalizada 1 a 1.",
   "url": "https://www.kinevic.cl/",
-  "logo": "https://www.kinevic.cl/og-image.jpg",
+  "logo": "https://www.kinevic.cl/img/logo-kinevic-centro-kinesiologia-talca.webp",
+  "founder": { "@id": "https://www.kinevic.cl/equipo/victor-diaz-magana/#persona" },
+  "employee": [
+    { "@id": "https://www.kinevic.cl/equipo/victor-diaz-magana/#persona" },
+    { "@id": "https://www.kinevic.cl/piso-pelvico-talca/#daniela-rojas" }
+  ],
+  "foundingDate": "2022",
   "image": "https://www.kinevic.cl/og-image.jpg",
   "telephone": "+56996631822",
   "priceRange": "$$",
@@ -2021,7 +2044,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <ul class="nav-links">
     <li><a href="#servicios">Servicios</a></li>
-    <li><a href="#equipo">Especialistas</a></li>
+    <li><a href="#equipo">Equipo</a></li>
     <li><a href="#planes">Planes</a></li>
     <li><a href="#casos">Casos</a></li>
     <li><a href="#deportistas">Deportistas</a></li>
@@ -2037,8 +2060,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="inicio">
   <div class="hero-text">
     <span class="hero-tag">Brisas del Centro · Talca, Región del Maule</span>
-    <h1>Kinesiólogo en <em>Talca</em> <br>Rehabilitación y rendimiento</h1>
-    <p class="hero-sub">Evaluación kinésica, ejercicio terapéutico y progresión planificada, con <strong style="color:#1A1A1A;font-weight:700;">atención 1 a 1 de 40 minutos</strong>. <strong style="color:#1A1A1A;font-weight:700;">Bono Fonasa</strong> y particular, en Brisas del Centro, Talca.</p>
+    <h1>Kinesiólogo en <em>Talca</em> <br>con plan, medición y criterios de alta</h1>
+    <p class="hero-sub">Evaluación kinésica, ejercicio terapéutico y progresión planificada, con <strong style="color:#1A1A1A;font-weight:700;">atención 1 a 1 de 40 minutos</strong>. No damos el alta por fecha: la damos cuando cumples los criterios para volver a lo tuyo. <strong style="color:#1A1A1A;font-weight:700;">Bono Fonasa</strong> y particular, en Brisas del Centro, Talca.</p>
     <div class="hero-btns">
       <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" class="btn-primary">Agendar evaluación →</a>
       <a href="#planes" class="btn-outline">Ver planes y valores</a>
@@ -2133,7 +2156,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="service-desc">Entrenamiento guiado por kinesiólogo para prevenir lesiones y mejorar tu rendimiento.</p>
     </div>
     <div class="service-item">
-            <span class="service-icon"><img loading="lazy" decoding="async" src="img/icono-kinesiologia-respiratoria.webp" alt="" style="width:2rem;height:2rem;display:block;object-fit:contain;" width="72" height="72"></span>
+            <span class="service-icon"><img loading="lazy" decoding="async" src="img/icono-kinesiologia-respiratoria.webp" alt="Ícono de kinesiología respiratoria infantil" style="width:2rem;height:2rem;display:block;object-fit:contain;" width="72" height="72"></span>
       <div class="service-name">Kinesiología Respiratoria Infantil</div>
       <p class="service-desc">Tratamiento respiratorio para niños: bronquitis, asma y bronquiolitis.</p>
     </div>
@@ -2180,35 +2203,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- EQUIPO -->
 <section id="equipo">
   <p class="section-tag reveal">Quiénes somos</p>
-  <h2 class="section-title equipo-main-title reveal">Kinesiólogos comprometidos<br>con tu recuperación</h2>
-  <p class="equipo-subtitle-top reveal">Atención personalizada, ejercicio terapéutico y rehabilitación basada en evidencia para ayudarte a volver a hacer lo que te gusta.</p>
-  <div class="equipo-grid reveal">
-    <div class="equipo-img">
-      <img loading="lazy" decoding="async" src="img/equipo-kinesiologos-kinevic-talca.webp" alt="Equipo KINEVIC - Víctor Díaz e Ignacio Fuentes" width="840" height="680" />
+  <h2 class="section-title equipo-main-title reveal">Rehabilitación que se planifica como un entrenamiento</h2>
+  <p class="equipo-subtitle-top reveal">KINEVIC nació en Talca en 2022 con una convicción: moverse es parte de la solución. Cada proceso parte con una evaluación, sigue con objetivos claros y avanza con cargas progresivas hasta cumplir criterios de alta. Atendemos 1 a 1, en sesiones de 40 minutos, y todo el equipo trabaja con el mismo método.</p>
+  <div class="pilares reveal">
+    <div class="pilar"><span class="pilar-num">01</span><p class="pilar-t">Evaluamos antes de tratar</p><p class="pilar-d">Entendemos qué mantiene tu dolor o tu limitación antes de decidir qué hacer.</p></div>
+    <div class="pilar"><span class="pilar-num">02</span><p class="pilar-t">Progresamos con criterio</p><p class="pilar-d">Ajustamos la carga según cómo respondes, no según un protocolo fijo.</p></div>
+    <div class="pilar"><span class="pilar-num">03</span><p class="pilar-t">Te damos el alta con criterios</p><p class="pilar-d">Vuelves a tu deporte o a tu rutina cuando lo demuestran los resultados, no el calendario.</p></div>
+  </div>
+
+  <div class="director reveal" id="director">
+    <div class="director-foto">
+      <img loading="lazy" decoding="async" src="img/victor-diaz-magana-kinesiologo-talca.webp" alt="Víctor Díaz Magaña, kinesiólogo y director clínico de KINEVIC en Talca" width="426" height="495" />
     </div>
-    <div class="equipo-text">
-      <p class="equipo-body">En KINEVIC trabajamos con un enfoque basado en evidencia para ayudarte a recuperar tu movilidad, disminuir el dolor y volver a tus actividades con confianza. Cada tratamiento es personalizado y adaptado a tus objetivos, con atención directa de kinesiólogos comprometidos con tu recuperación.</p>
-      <div class="equipo-trust">
-        <div class="trust-item"><span class="trust-icon"><svg class="icx icx--fill"><use href="#i-star"/></svg></span><div><strong>100</strong><span>reseñas positivas</span></div></div>
-        <div class="trust-item"><span class="trust-icon">⏱️</span><div><strong>1 a 1</strong><span>atención personalizada</span></div></div>
-        <div class="trust-item"><span class="trust-icon"><svg class="icx"><use href="#i-med"/></svg></span><div><strong>Fonasa</strong><span>disponible</span></div></div>
-        <div class="trust-item"><span class="trust-icon"><svg class="icx"><use href="#i-pin"/></svg></span><div><strong>Talca</strong><span>Brisas del Centro</span></div></div>
+    <div class="director-texto">
+      <p class="director-tag">Quién dirige KINEVIC</p>
+      <h3 class="director-nombre">Víctor Díaz Magaña</h3>
+      <p class="director-rol">Kinesiólogo · Fundador y director clínico</p>
+      <p class="director-cred">Kinesiólogo UCM <span>·</span> Magíster en Fisiología Clínica del Ejercicio (UFT) <span>·</span> Docente clínico UCM desde 2019</p>
+      <p class="director-bio">Víctor fundó KINEVIC en 2022 y diseñó el método con el que trabaja todo el equipo: evaluar antes de tratar, progresar con criterio y dar el alta con criterios, no con fechas.</p>
+      <p class="director-bio">Desde 2019 es docente clínico de la Universidad Católica del Maule, donde supervisa la formación práctica de futuros kinesiólogos. Su experiencia incluye el Hospital del Trabajador de la ACHS y el trabajo con deportistas, como kinesiólogo del IND Región del Maule en los Juegos Binacionales 2025.</p>
+      <div class="director-btns">
+        <a href="/equipo/victor-diaz-magana/" class="btn-primary">Conocer su trayectoria →</a>
+        <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" rel="noopener" class="btn-outline">Agendar evaluación</a>
       </div>
-      <div class="equipo-badges">
-        <span class="badge">Rehabilitación deportiva</span>
-        <span class="badge">Post-quirúrgico</span>
-        <span class="badge">Ejercicio terapéutico</span>
-        <span class="badge">Atención Fonasa</span>
-      </div>
-      <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" class="btn-primary" style="display:inline-flex;margin-top:0.5rem;">Agendar evaluación →</a>
     </div>
   </div>
 </section>
 
 <!-- ESPECIALISTAS -->
 <section id="especialistas" style="background:var(--charcoal);padding:5rem 5vw;">
-  <p class="section-tag reveal" style="color:var(--teal);">Equipo especialista</p>
-  <h2 class="section-title reveal" style="color:var(--white);margin-bottom:0.75rem;">Atención especializada para cada etapa de vida</h2>
+  <p class="section-tag reveal" style="color:var(--teal);">Equipo</p>
+  <h2 class="section-title reveal" style="color:var(--white);margin-bottom:0.75rem;">Atención dedicada para cada etapa de vida</h2>
   <p class="section-sub reveal" style="color:rgba(255,255,255,0.62);margin-bottom:3rem;">KINEVIC cuenta con kinesiólogas con formación específica en sus áreas y atención dedicada en cada sesión.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;" class="reveal">
 
@@ -2354,7 +2379,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>Emisión del bono disponible en consulta</li>
       </ul>
       <p class="plan-ideal"><strong style="font-style:normal;">Atención con bono Fonasa.</strong> Presentas tu orden médica y gestionamos la emisión del bono en KINEVIC el día de tu atención. <a href="/kinesiologo-fonasa-talca/" style="color:var(--teal);font-weight:700;font-style:normal;">Kinesiología con bono Fonasa en Talca →</a></p>
-      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20rehabilitaci%C3%B3n%20con%20bono%20Fonasa%20en%20Kinevic" target="_blank" class="btn-plan">Agendar evaluación →</a>
+      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20rehabilitaci%C3%B3n%20con%20bono%20Fonasa%20en%20Kinevic" target="_blank" class="btn-plan">Agendar por WhatsApp →</a>
     </div>
 
     <div class="plan-card plan-card--clinico">
@@ -2371,7 +2396,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>Boleta para reembolso de isapre o seguro complementario</li>
       </ul>
       <p class="plan-ideal">Sin trámite de bono y con mayor flexibilidad de agenda.</p>
-      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20el%20pack%20particular%20de%20rehabilitaci%C3%B3n%20en%20Kinevic" target="_blank" class="btn-plan">Agendar evaluación →</a>
+      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20el%20pack%20particular%20de%20rehabilitaci%C3%B3n%20en%20Kinevic" target="_blank" class="btn-plan">Agendar por WhatsApp →</a>
     </div>
     <div class="plan-card plan-card--clinico">
       <div class="plan-tag-top">Piso pélvico</div>
@@ -2384,11 +2409,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>Incontinencia, dolor pélvico y disfunciones del suelo pélvico</li>
         <li>Embarazo y recuperación postparto</li>
         <li>Sesiones de 1 hora, atención 1 a 1</li>
-        <li>Kinesióloga especialista, en box privado</li>
+        <li>Kinesióloga dedicada a piso pélvico, en box privado</li>
         <li>Atención de lunes a viernes</li>
       </ul>
       <p class="plan-ideal">Un espacio reservado y sin apuro para un motivo de consulta que muchos pacientes postergan. Atención de hombres y mujeres, con Daniela Rojas. <a href="/piso-pelvico-talca/" style="color:var(--teal);font-weight:700;font-style:normal;">Kinesiología de piso pélvico en Talca →</a></p>
-      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20rehabilitaci%C3%B3n%20de%20piso%20p%C3%A9lvico%20en%20Kinevic" target="_blank" class="btn-plan">Agendar evaluación →</a>
+      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20rehabilitaci%C3%B3n%20de%20piso%20p%C3%A9lvico%20en%20Kinevic" target="_blank" class="btn-plan">Agendar por WhatsApp →</a>
     </div>
 
   </div>
@@ -2512,7 +2537,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       $83.360 · 10 sesiones de kinesiología
     </span>
   </div>
-  <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20atenci%C3%B3n%20Fonasa%20en%20Kinevic" target="_blank" class="btn-primary">Agendar evaluación</a>
+  <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20info%20sobre%20atenci%C3%B3n%20Fonasa%20en%20Kinevic" target="_blank" class="btn-primary">Agendar por WhatsApp</a>
 </div>
 
 <!-- DEPORTISTAS KINEVIC -->
@@ -2559,7 +2584,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   </div>
 
-  <p class="deportistas-nota reveal">Cada deportista tiene objetivos distintos. Nuestro trabajo es acompañar el proceso con una planificación individualizada y basada en evidencia.<br><span class="brand-descriptor">KINEVIC · Clinical Performance Studio</span></p>
+  <p class="deportistas-nota reveal">Cada deportista tiene objetivos distintos. Nuestro trabajo es acompañar el proceso con una planificación individualizada y basada en evidencia.</p>
 </section>
 
 
@@ -2843,7 +2868,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer-logo-text">
         <span class="footer-logo-name">KINEVIC</span>
         <span class="footer-logo-tagline">Centro de Kinesiología en Talca</span>
-        <span class="footer-logo-descriptor">Clinical Performance Studio</span>
       </div>
       <p class="footer-desc">Centro de kinesiología en Talca. Rehabilitación deportiva, post-quirúrgica y ejercicio terapéutico con atención personalizada 1 a 1 y cobertura Fonasa en Brisas del Centro, Talca.</p>
       <span class="footer-badge"><svg class="icx"><use href="#i-med"/></svg>Atención Fonasa y particular</span>
