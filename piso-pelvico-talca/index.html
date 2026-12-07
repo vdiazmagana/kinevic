@@ -506,5 +506,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script>
 
+<script>
+/* Eventos de clic en llamados a la acción (dic 2026). En GTM: activador de evento personalizado "kinevic_cta" y etiqueta de evento GA4 con cta_tipo, cta_ubicacion y cta_pagina */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'',t=null;
+if(h.indexOf('wa.me/')>-1)t='whatsapp';else if(h.indexOf('agendaweb.salutem.cl')>-1)t='reserva_online';else if(h.indexOf('/equipo/')>-1)t='perfil_director';if(!t)return;
+var sec=a.closest('section[id],header,nav,footer,.kv-mbar');var u=sec?(sec.id||sec.className||sec.tagName.toLowerCase()):'otro';
+window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'kinevic_cta',cta_tipo:t,cta_ubicacion:String(u).split(' ')[0],cta_pagina:location.pathname});},true);
+</script>
 </body>
 </html>
