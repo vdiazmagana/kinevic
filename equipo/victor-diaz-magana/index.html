@@ -164,6 +164,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   thead th { font-size:0.72rem !important; letter-spacing:0.09em !important; }
   .prof-ini { color:#1A6379 !important; }
 
+  .eje{margin:1.5rem 0 0;padding:1.25rem;border:1px solid rgba(0,0,0,0.08);border-radius:10px;background:#fff}
+  .eje-flujo{list-style:none;margin:0 0 1rem;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;counter-reset:none}
+  .eje-flujo li{position:relative;background:#EBF6F8;border:1.5px solid #54AAC4;border-radius:10px;padding:0.9rem 0.6rem;text-align:center;display:flex;flex-direction:column;gap:0.2rem}
+  .eje-flujo li b{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1rem;color:#1B2022}
+  .eje-flujo li span{font-size:0.88rem;color:#4A5563;line-height:1.35}
+  .eje-flujo li:not(:last-child)::after{content:'→';position:absolute;right:-1.35rem;top:50%;transform:translateY(-50%);color:#1A6379;font-weight:700;font-size:1.1rem}
+  .eje-flujo li.eje-fin{background:#1A6379;border-color:#1A6379}
+  .eje-flujo li.eje-fin b,.eje-flujo li.eje-fin span{color:#fff}
+  .eje .eje-nota{font-size:0.95rem;line-height:1.5;color:#4A5563;margin:0.3rem 0}
+  .eje .eje-nota b{color:#1A6379}
+  .eje figcaption{font-size:0.82rem;line-height:1.4;color:#5A6474;margin-top:0.75rem}
+  @media(max-width:640px){.eje-flujo{grid-template-columns:1fr;gap:1.4rem}.eje-flujo li:not(:last-child)::after{content:'↓';right:auto;left:50%;top:auto;bottom:-1.35rem;transform:translateX(-50%)}}
 </style>
 <style>
   .perfil { display:grid; grid-template-columns:240px 1fr; gap:2rem; align-items:start; }
@@ -260,6 +272,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <p>Desde 2019 es docente clínico de la Escuela de Kinesiología de la UCM, donde supervisa la práctica clínica de estudiantes. Esa experiencia formando profesionales es la base del método de KINEVIC: cada decisión de tratamiento se explica, se fundamenta y se puede revisar.</p>
     <p>Entre 2017 y 2020 hizo reemplazos en el Hospital del Trabajador de la ACHS, en los equipos de columna, extremidad superior y extremidad inferior, y en agencias ACHS de la región. Esa etapa, centrada en lesiones traumáticas y postoperatorias, es la base de su manejo de pacientes complejos. También trabajó en atención hospitalaria en Clínica Lircay y en el Centro Médico Brisas Salud.</p>
     <p>En el deporte, acompañó el retorno a competencia de Javier Valenzuela, campeón nacional de downhill y enduro, tras una fractura de ambas muñecas, y fue kinesiólogo del IND Región del Maule en los Juegos Binacionales de 2025. Su tesis de magíster investigó el eje músculo–cerebro, centrándose en la catepsina B, una proteína que el músculo libera durante el ejercicio. En modelos animales, se observó que, en ausencia de esta proteína, el ejercicio no produce mejoras en la memoria. En humanos, el entrenamiento aumenta sus niveles en sangre, los que se han asociado con un mejor rendimiento de la memoria. Sin embargo, todavía no se ha demostrado que esta relación sea causal.</p>
+    <figure class="eje" aria-label="Eje músculo–cerebro y catepsina B">
+      <ol class="eje-flujo">
+        <li><b>Ejercicio</b><span>aeróbico, como correr</span></li>
+        <li><b>Músculo</b><span>libera catepsina B</span></li>
+        <li><b>Sangre</b><span>sus niveles aumentan</span></li>
+        <li class="eje-fin"><b>Cerebro</b><span>hipocampo</span></li>
+      </ol>
+      <p class="eje-nota"><b>En ratones:</b> favorece la formación de neuronas nuevas en el hipocampo y la memoria.</p>
+      <p class="eje-nota"><b>En personas:</b> sus niveles se asocian con mejor memoria; aún no se demuestra que la causen.</p>
+      <figcaption>Esquema elaborado por KINEVIC a partir de Moon et al., <em>Cell Metabolism</em>, 2016.</figcaption>
+    </figure>
     <p>Su enfoque es simple de decir y exigente de aplicar: <strong>la rehabilitación real es con ejercicio</strong>, con la carga correcta en cada etapa.</p>
   </section>
 
