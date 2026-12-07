@@ -1202,12 +1202,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
 
     /* Fachada como g-main: priorizar parte superior donde está el letrero KINEVIC */
-    #centro .g-main img {
+    #centro .g-main img, #equipo .g-main img {
       object-position: center top;
       object-fit: cover;
     }
     /* Secundarias: centrado estándar */
-    #centro .g-small img {
+    #centro .g-small img, #equipo .g-small img {
       object-position: center center;
     }
 
@@ -1926,6 +1926,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .director-bio { font-size:1.02rem; color:#3d4652; line-height:1.75; margin-bottom:0.8rem; }
   .director-btns { display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1.2rem; }
   @media(max-width:860px){ .pilares{grid-template-columns:1fr;} .director{grid-template-columns:1fr; padding:1.5rem;} .director-foto{max-width:320px;} .director-nombre{font-size:1.6rem;} }
+
+  /* Alineación de marca (dic 2026) */
+  .hero-pos{margin-top:1rem;font-family:'Montserrat',sans-serif;font-weight:700;font-size:0.95rem;color:#1A6B79;letter-spacing:0.01em}
+  .tambien{max-width:1100px;margin:2rem auto 0;padding:1.5rem 1.75rem;border:1px solid rgba(255,255,255,0.08);border-radius:10px}
+  .tambien-label{font-family:'Montserrat',sans-serif;font-size:0.75rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:0.9rem}
+  .tambien-list{list-style:none;display:flex;flex-wrap:wrap;gap:0.6rem;padding:0;margin:0}
+  .tambien-list li{font-size:0.95rem;color:rgba(255,255,255,0.85);border:1px solid rgba(91,184,196,0.35);border-radius:999px;padding:0.4rem 0.95rem}
+  .tambien-list a{color:inherit;text-decoration:underline;text-decoration-color:rgba(91,184,196,0.7)}
+  .centro-mini{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.25rem;max-width:1100px;margin:3rem auto 1.25rem;color:var(--charcoal)}
+  #equipo .gallery-grid{max-width:1100px;margin:0 auto}
+  .esp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem}
+  .desliza{display:none;font-size:0.85rem;color:rgba(255,255,255,0.6);margin:-0.5rem 0 1rem}
+  @media(max-width:768px){
+    .planes-grid-3,.planes-grid-2,.esp-grid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding-bottom:0.75rem;-webkit-overflow-scrolling:touch}
+    .planes-grid-3>.plan-card,.planes-grid-2>.plan-card,.esp-grid>div{flex:0 0 86%;scroll-snap-align:center}
+    .esp-grid{align-items:flex-start}
+    .desliza{display:block}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -2084,6 +2102,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" class="btn-primary">Agendar evaluación →</a>
       <a href="#planes" class="btn-outline">Ver planes y valores</a>
     </div>
+    <p class="hero-pos">Kinesiología de estándar deportivo, también con Fonasa.</p>
   </div>
   <div class="hero-cards">
 
@@ -2120,29 +2139,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 class="section-title reveal">Servicios de kinesiología en Talca</h2>
   <p class="section-sub reveal">Desde lesiones agudas hasta rehabilitación de alto rendimiento. Cada plan diseñado para tu caso, con cobertura Fonasa y particular en Talca centro.</p>
 
-  <!-- MÁS SOLICITADOS -->
-  <p class="servicios-featured-label reveal">Servicios más solicitados</p>
-  <div class="servicios-featured reveal">
-    <a href="#planes" class="featured-item">
-      <span class="featured-icon"><svg class="icx" aria-hidden="true"><use href="#t-run"/></svg></span>
-      <span class="featured-name">Rehabilitación deportiva</span>
-    </a>
-    <a href="#planes" class="featured-item">
-      <span class="featured-icon"><svg class="icx" aria-hidden="true"><use href="#t-bone"/></svg></span>
-      <span class="featured-name">Dolor lumbar y columna</span>
-    </a>
-    <a href="#planes" class="featured-item">
-      <span class="featured-icon"><svg class="icx" aria-hidden="true"><use href="#t-bandage"/></svg></span>
-      <span class="featured-name">Rehabilitación postquirúrgica</span>
-    </a>
-    <a href="/kinesiologo-fonasa-talca/" class="featured-item featured-item--fonasa">
-      <span class="featured-icon"><svg class="icx"><use href="#i-med"/></svg></span>
-      <span class="featured-name">Atención Fonasa</span>
-    </a>
-  </div>
-
-  <p class="servicios-all-label reveal">Todos nuestros servicios</p>
-  <div class="services-grid reveal">
+<div class="services-grid reveal">
     <div class="service-item">
       <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-bone"/></svg></span>
       <div class="service-name">Dolor de columna</div>
@@ -2155,7 +2152,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="service-item">
       <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-bandage"/></svg></span>
-      <div class="service-name">Rehabilitación post-quirúrgica</div>
+      <div class="service-name">Rehabilitación postquirúrgica</div>
       <p class="service-desc">Recuperación guiada tras cirugías de rodilla, hombro, cadera y columna.</p>
     </div>
     <div class="service-item">
@@ -2173,36 +2170,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="service-name">Ejercicio terapéutico</div>
       <p class="service-desc">Entrenamiento guiado por kinesiólogo para prevenir lesiones y mejorar tu rendimiento.</p>
     </div>
-    <div class="service-item">
-            <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-lungs"/></svg></span>
-      <div class="service-name">Kinesiología Respiratoria Infantil</div>
-      <p class="service-desc">Tratamiento respiratorio para niños: bronquitis, asma y bronquiolitis.</p>
-    </div>
-    <div class="service-item">
-      <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-flower"/></svg></span>
-      <div class="service-name">Rehabilitación Piso Pélvico</div>
-      <p class="service-desc">Evaluación y tratamiento de la incontinencia y las disfunciones del suelo pélvico, en hombres y mujeres. <a href="/piso-pelvico-talca/" style="color:var(--teal);font-weight:700;">Kinesiología de piso pélvico en Talca →</a></p>
-    </div>
-    <div class="service-item">
-      <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-heart-handshake"/></svg></span>
-      <div class="service-name">Kinesiología en Embarazo</div>
-      <p class="service-desc">Acompañamiento durante la gestación: menos dolor y movimiento seguro.</p>
-    </div>
-    <div class="service-item">
-      <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-baby-carriage"/></svg></span>
-      <div class="service-name">Rehabilitación Postparto</div>
-      <p class="service-desc">Recuperación funcional tras el parto: diástasis abdominal, suelo pélvico y retorno progresivo al movimiento.</p>
-    </div>
-    <div class="service-item">
-      <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-heartbeat"/></svg></span>
-      <div class="service-name">Kinesiología Cardíaca</div>
-      <p class="service-desc">Rehabilitación cardiovascular supervisada para recuperar tu funcionalidad.</p>
-    </div>
-    <div class="service-item">
-      <span class="service-icon"><svg class="icx" aria-hidden="true"><use href="#t-flame"/></svg></span>
-      <div class="service-name">Kinesiología Metabólica</div>
-      <p class="service-desc">Ejercicio terapéutico para sobrepeso, obesidad y cirugía bariátrica.</p>
-    </div>
+  </div>
+
+  <div class="tambien reveal">
+    <p class="tambien-label">También atendemos</p>
+    <ul class="tambien-list">
+      <li>Kinesiología respiratoria infantil</li>
+      <li><a href="/piso-pelvico-talca/">Rehabilitación de piso pélvico</a></li>
+      <li>Kinesiología en el embarazo</li>
+      <li>Rehabilitación postparto</li>
+      <li>Kinesiología cardíaca</li>
+      <li>Kinesiología metabólica</li>
+    </ul>
   </div>
 
   <!-- SERVICIOS CTA -->
@@ -2246,6 +2225,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </div>
   </div>
+  <h3 class="centro-mini reveal">Nuestro espacio en Brisas del Centro</h3>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item g-main">
+      <img loading="lazy" decoding="async" src="img/fachada-kinevic-brisas-del-centro-talca.webp" alt="Fachada del centro de kinesiología KINEVIC en Brisas del Centro, Talca" width="613" height="900" />
+    </div>
+    <div class="gallery-item g-small">
+      <img loading="lazy" decoding="async" src="img/atencion-kinesiologica-1a1-talca.webp" alt="Atención kinesiológica personalizada 1 a 1 en Talca - KINEVIC" width="596" height="900" />
+    </div>
+    <div class="gallery-item g-small">
+      <img loading="lazy" decoding="async" src="img/sala-ejercicio-terapeutico-kinevic-talca.webp" alt="Sala de ejercicio terapéutico y rehabilitación en Talca - KINEVIC" width="586" height="786" />
+    </div>
+    <div class="gallery-item g-small">
+      <img loading="lazy" decoding="async" src="img/rehabilitacion-adulto-mayor-talca.webp" alt="Rehabilitación funcional para adulto mayor en Talca - KINEVIC" width="588" height="768" />
+    </div>
+  </div>
 </section>
 
 <!-- ESPECIALISTAS -->
@@ -2253,7 +2247,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="section-tag reveal" style="color:var(--teal);">Equipo</p>
   <h2 class="section-title reveal" style="color:var(--white);margin-bottom:0.75rem;">Atención dedicada para cada etapa de vida</h2>
   <p class="section-sub reveal" style="color:rgba(255,255,255,0.62);margin-bottom:3rem;">KINEVIC cuenta con kinesiólogos y kinesiólogas con formación en sus áreas y atención dedicada en cada sesión.</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;" class="reveal">
+  <p class="desliza">Desliza para ver al equipo →</p>
+  <div class="esp-grid reveal">
 
     <!-- Ignacio -->
     <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:2.25rem;transition:all 0.25s;border-top:3px solid var(--teal);">
@@ -2274,7 +2269,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div style="display:flex;gap:0.75rem;align-items:flex-start;">
           <span style="color:var(--teal);font-weight:700;flex-shrink:0;">▪</span>
           <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología Respiratoria Infantil</div>
+            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología respiratoria infantil</div>
             <div style="font-size:1.05rem;color:rgba(255,255,255,0.72);font-weight:300;line-height:1.7;">Tratamiento respiratorio para niños: bronquitis, asma y bronquiolitis.</div>
           </div>
         </div>
@@ -2286,28 +2281,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
         <div>
           <div style="font-family:'Montserrat',sans-serif;font-size:1.35rem;font-weight:800;color:var(--white);line-height:1.2;">Daniela Rojas</div>
-          <div style="font-size:0.8rem;color:var(--teal);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-top:0.2rem;">Kinesióloga · Piso Pélvico</div>
+          <div style="font-size:0.8rem;color:var(--teal);font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-top:0.2rem;">Kinesióloga · Piso pélvico</div>
         </div>
       </div>
       <div style="display:flex;flex-direction:column;gap:0.75rem;">
         <div style="display:flex;gap:0.75rem;align-items:flex-start;">
           <span style="color:var(--teal);font-weight:700;flex-shrink:0;">▪</span>
           <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Rehabilitación Piso Pélvico</div>
+            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Rehabilitación de piso pélvico</div>
             <div style="font-size:1.05rem;color:rgba(255,255,255,0.72);font-weight:300;line-height:1.7;">Evaluación y tratamiento de disfunciones del suelo pélvico, incontinencia y dolor pélvico.</div>
           </div>
         </div>
         <div style="display:flex;gap:0.75rem;align-items:flex-start;">
           <span style="color:var(--teal);font-weight:700;flex-shrink:0;">▪</span>
           <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología en Embarazo</div>
+            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología en el embarazo</div>
             <div style="font-size:1.05rem;color:rgba(255,255,255,0.72);font-weight:300;line-height:1.7;">Acompañamiento kinesiológico durante la gestación para bienestar y movimiento seguro.</div>
           </div>
         </div>
         <div style="display:flex;gap:0.75rem;align-items:flex-start;">
           <span style="color:var(--teal);font-weight:700;flex-shrink:0;">▪</span>
           <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Rehabilitación Postparto</div>
+            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Rehabilitación postparto</div>
             <div style="font-size:1.05rem;color:rgba(255,255,255,0.72);font-weight:300;line-height:1.7;">Recuperación funcional tras el parto: diástasis, suelo pélvico y reintegración al movimiento.</div>
           </div>
         </div>
@@ -2326,14 +2321,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div style="display:flex;gap:0.75rem;align-items:flex-start;">
           <span style="color:var(--teal);font-weight:700;flex-shrink:0;">▪</span>
           <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología Cardíaca</div>
+            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología cardíaca</div>
             <div style="font-size:1.05rem;color:rgba(255,255,255,0.72);font-weight:300;line-height:1.7;">Programa de rehabilitación cardiovascular y recuperación funcional para pacientes cardíacos.</div>
           </div>
         </div>
         <div style="display:flex;gap:0.75rem;align-items:flex-start;">
           <span style="color:var(--teal);font-weight:700;flex-shrink:0;">▪</span>
           <div>
-            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología Metabólica</div>
+            <div style="font-family:'Montserrat',sans-serif;font-size:1.15rem;font-weight:700;color:var(--white);margin-bottom:0.3rem;">Kinesiología metabólica</div>
             <div style="font-size:1.05rem;color:rgba(255,255,255,0.72);font-weight:300;line-height:1.7;">Programa de ejercicio terapéutico para sobrepeso, obesidad y cirugía bariátrica.</div>
           </div>
         </div>
@@ -2344,31 +2339,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <!-- CENTRO -->
-<section id="centro">
-  <p class="section-tag reveal">Nuestro espacio</p>
-  <h2 class="section-title reveal">Un espacio diseñado<br>para tu recuperación</h2>
-  <p class="section-sub reveal">Contamos con espacios diseñados para evaluación, rehabilitación y ejercicio terapéutico, permitiendo acompañarte en cada etapa de tu recuperación.</p>
-  <div class="centro-benefits reveal">
-    <div class="centro-benefit"><span><svg class="icx" aria-hidden="true"><use href="#t-barbell"/></svg></span><span>Área equipada para ejercicio terapéutico</span></div>
-    <div class="centro-benefit"><span><svg class="icx"><use href="#i-med"/></svg></span><span>Atención personalizada 1 a 1</span></div>
-    <div class="centro-benefit"><span><svg class="icx"><use href="#i-pin"/></svg></span><span>Ubicación céntrica en Talca</span></div>
-    <div class="centro-benefit"><span><svg class="icx" aria-hidden="true"><use href="#t-parking"/></svg></span><span>Acceso y estacionamiento cercano</span></div>
-  </div>
-  <div class="gallery-grid reveal">
-    <div class="gallery-item g-main">
-      <img loading="lazy" decoding="async" src="img/fachada-kinevic-brisas-del-centro-talca.webp" alt="Fachada del centro de kinesiología KINEVIC en Brisas del Centro, Talca" width="613" height="900" />
-    </div>
-    <div class="gallery-item g-small">
-      <img loading="lazy" decoding="async" src="img/atencion-kinesiologica-1a1-talca.webp" alt="Atención kinesiológica personalizada 1 a 1 en Talca - KINEVIC" width="596" height="900" />
-    </div>
-    <div class="gallery-item g-small">
-      <img loading="lazy" decoding="async" src="img/sala-ejercicio-terapeutico-kinevic-talca.webp" alt="Sala de ejercicio terapéutico y rehabilitación en Talca - KINEVIC" width="586" height="786" />
-    </div>
-    <div class="gallery-item g-small">
-      <img loading="lazy" decoding="async" src="img/rehabilitacion-adulto-mayor-talca.webp" alt="Rehabilitación funcional para adulto mayor en Talca - KINEVIC" width="588" height="768" />
-    </div>
-  </div>
-</section>
+
 
 <!-- PLANES -->
 <style>
@@ -2405,6 +2376,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h3 class="planes-sub-title reveal">Planes KINEVIC · Rehabilitación</h3>
   <p class="planes-category-desc reveal">Para personas con dolor, lesiones o cirugía reciente. Es un proceso clínico: evaluación kinésica, diagnóstico, plan de cargas progresivo y criterios de alta.</p>
 
+  <p class="desliza">Desliza para ver los tres planes →</p>
   <div class="planes-grid-3 reveal">
 
     <div class="plan-card plan-card--clinico">
@@ -2468,6 +2440,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="planes-category-desc reveal">Para cuando ya terminaste tu rehabilitación y quieres sostener lo que ganaste.</p>
     <p class="planes-help reveal">No reemplazan un proceso de rehabilitación: son para quien ya fue dado de alta y quiere mantener fuerza, movilidad y prevención con acompañamiento profesional.</p>
 
+    <p class="desliza">Desliza para ver los dos planes →</p>
     <div class="planes-grid-2 reveal">
       <div class="plan-card">
         <div class="plan-name">KINEVIC MOVE</div>
@@ -2540,7 +2513,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="caso-javier-title">Javier Valenzuela<br>Corredor Elite Downhill - Team Cube</div>
         <span class="caso-resultado">✓ Retorno a competencia</span>
         <p class="caso-javier-desc">Después de fracturarse ambas muñecas, Javier enfrentó un largo proceso de recuperación. Con una rehabilitación personalizada y objetivos claros, logró recuperar su función, volver a entrenar y regresar a las competencias. Porque una lesión no tiene por qué marcar el final de tu deporte, sino el comienzo de una recuperación bien planificada.</p>
-        <a href="https://wa.me/56996631822?text=Hola%2C%20soy%20deportista%20y%20quiero%20info%20sobre%20rehabilitaci%C3%B3n%20en%20Kinevic" target="_blank" class="btn-primary" style="font-size:0.82rem;padding:0.7rem 1.5rem;">Consultar →</a>
+        <a href="https://wa.me/56996631822?text=Hola%2C%20soy%20deportista%20y%20quiero%20info%20sobre%20rehabilitaci%C3%B3n%20en%20Kinevic" target="_blank" class="btn-primary" style="font-size:0.82rem;padding:0.7rem 1.5rem;">Escribir por WhatsApp →</a>
       </div>
     </div>
   </div>
@@ -2548,20 +2521,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- AGENDAR -->
 <section id="agendar">
-  <p class="section-tag reveal">Nuestro proceso</p>
-  <h2 class="section-title reveal" style="color:var(--white)">Cómo trabajamos</h2>
+  <p class="section-tag reveal">Cómo empezar</p>
+  <h2 class="section-title reveal" style="color:var(--white)">Qué pasa cuando agendas</h2>
   <div class="agenda-grid reveal">
     <div>
-      <div class="agenda-step"><div class="step-num">1</div><div><div class="step-title">Evaluación inicial</div><div class="step-desc">Conversamos sobre tu motivo de consulta y hacemos una evaluación en profundidad — no tratamos sin entender primero. Si tu caso lo permite, empezamos el tratamiento ese mismo día.</div></div></div>
-      <div class="agenda-step"><div class="step-num">2</div><div><div class="step-title">Diagnóstico funcional</div><div class="step-desc">Identificamos los factores que están manteniendo tu dolor o tu limitación funcional, y definimos sobre cuáles vamos a trabajar.</div></div></div>
-      <div class="agenda-step"><div class="step-num">3</div><div><div class="step-title">Plan personalizado</div><div class="step-desc">Diseñamos un plan a tu medida. Sin protocolos genéricos, sin turnos masivos.</div></div></div>
-      <div class="agenda-step"><div class="step-num">4</div><div><div class="step-title">Seguimiento y progresión</div><div class="step-desc">Acompañamos tu recuperación etapa a etapa, ajustando el plan según tus avances.</div></div></div>
+      <div class="agenda-step"><div class="step-num">1</div><div><div class="step-title">Reservas o nos escribes</div><div class="step-desc">Eliges día y hora en la agenda en línea o nos escribes por WhatsApp. Atendemos con bono Fonasa y particular.</div></div></div>
+      <div class="agenda-step"><div class="step-num">2</div><div><div class="step-title">Primera sesión con evaluación</div><div class="step-desc">La primera sesión incluye la evaluación kinésica. Si tu caso lo permite, empezamos el tratamiento ese mismo día.</div></div></div>
+      <div class="agenda-step"><div class="step-num">3</div><div><div class="step-title">Objetivos para tu recuperación</div><div class="step-desc">Te explicamos qué encontramos y definimos contigo los objetivos de tu plan.</div></div></div>
+      <div class="agenda-step"><div class="step-num">4</div><div><div class="step-title">Sesiones 1 a 1 de 40 minutos</div><div class="step-desc">Cada sesión es individual. Ajustamos el plan según tu respuesta hasta que estés preparado para retomar tu actividad.</div></div></div>
     </div>
     <div class="agenda-cta">
       <p class="agenda-cta-title">¿Listo para comenzar tu recuperación?</p>
       <p class="agenda-cta-sub">Agenda una evaluación y recibe un plan personalizado según tus objetivos.<br><span style="opacity:0.75;">★★★★★ 5,0 en Google · 100 reseñas · Brisas del Centro, Talca</span></p>
       <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" class="btn-white">Agendar evaluación →</a>
-      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Kinevic" target="_blank" class="btn-white-outline">Consultar por WhatsApp</a>
+      <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Kinevic" target="_blank" class="btn-white-outline">Agendar por WhatsApp</a>
       <p class="agenda-note" style="margin-top:0.25rem;">Por WhatsApp te respondemos y te confirmamos día y hora.</p>
       <p class="agenda-note"><svg class="icx"><use href="#i-pin"/></svg> Brisas del Centro · Talca · Atención Fonasa y particular</p>
     </div>
@@ -2831,7 +2804,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="contact-item"><div class="contact-icon"><svg class="icx"><use href="#i-cam"/></svg></div><div><div class="contact-label">Instagram</div><div class="contact-value"><a href="https://instagram.com/kinevic.cl" target="_blank">@kinevic.cl</a></div></div></div>
       <div class="contact-btns">
         <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" class="btn-primary">Agendar evaluación →</a>
-        <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Kinevic" target="_blank" class="btn-white-outline">Consultar por WhatsApp</a>
+        <a href="https://wa.me/56996631822?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Kinevic" target="_blank" class="btn-white-outline">Agendar por WhatsApp</a>
       </div>
     </div>
     <div class="map-wrap">
@@ -2866,7 +2839,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="https://agendaweb.salutem.cl/app/agenda-web/597E/kinevic/inicio" target="_blank" class="footer-cta">Agendar evaluación →</a>
     </div>
   </div>
-  <p class="footer-seo">KINEVIC es un centro de kinesiología clínica, rehabilitación y rendimiento en Talca. Ayudamos a deportistas, personas activas y pacientes en recuperación mediante programas personalizados de kinesiología deportiva, postquirúrgica, respiratoria, metabólica, embarazo y piso pélvico, con atención Fonasa y particular.</p>
+  <p class="footer-seo">KINEVIC es un centro de kinesiología en Talca donde la rehabilitación se planifica como un entrenamiento. Ayudamos a deportistas, personas activas y pacientes en recuperación mediante programas personalizados de kinesiología deportiva, postquirúrgica, respiratoria, metabólica, embarazo y piso pélvico, con atención Fonasa y particular.</p>
   <div class="footer-bottom">
     <span class="footer-text">© 2026 KINEVIC – Centro de Kinesiología · Talca, Chile</span>
   </div>
